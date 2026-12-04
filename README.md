@@ -1,13 +1,9 @@
 # 🤗 MyRxiv
 
+[![Release](https://img.shields.io/github/v/release/partrita/myRxiv?display_name=tag)](https://github.com/partrita/myRxiv/releases)
+[![License](https://img.shields.io/github/license/partrita/myRxiv.svg)](https://github.com/partrita/myRxiv/blob/main/LICENSE)
+
 The preprint repository for Me.
-
-
-![GitHub Repo stars](https://img.shields.io/github/stars/partrita/cheatsheets?style=social)
-![GitHub last commit](https://img.shields.io/github/last-commit/partrita/cheatsheets)
-![GitHub issues](https://img.shields.io/github/issues/partrita/cheatsheets)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/partrita/cheatsheets)
-![GitHub license](https://img.shields.io/github/license/partrita/cheatsheets)
 
 ## 🚀 소개
 
